@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "icp3FqyQosGkgBbiO/TB19vOTdGXlNtYBNEFoSpHDJY=",
+  "Source": "WhatsAppApi",
+  "BasePath": "_content/WhatsAppApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
